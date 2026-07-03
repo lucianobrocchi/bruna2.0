@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRUNA · Para comer y beber</title>
+  <meta name="description" content="BRUNA — café y bar de la ciudad. Especialidad, pastelería y noches con música. Para comer y beber." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="brand" aria-label="BRUNA inicio">
+        <img src="img/bruna-logo.png" alt="BRUNA" class="brand__logo" />
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#esencia">Nosotros</a>
+        <a href="#carta">Carta</a>
+        <a href="#catalogo">Productos</a>
+        <a href="#noches">Noches</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+            <path d="M2 3h2.2l2.3 12.2a1.6 1.6 0 0 0 1.6 1.3h8.9a1.6 1.6 0 0 0 1.6-1.3L21 7H6"/>
+          </svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <div class="hero__media">
+      <img src="img/89b72a53-0ecb-4e54-95b5-1c0e11891228.jpg" alt="Espresso cayendo en taza" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="eyebrow">Café · Take away · La Plata</p>
+      <h1 class="hero__title">PARA COMER<br/>Y BEBER</h1>
+      <p class="hero__sub">Café de especialidad y pastelería para llevar, frente a Plaza Malvinas.
+        Calidez, buena música y el mejor grano de la ciudad — para cruzar a la plaza.</p>
+      <div class="hero__cta">
+        <button class="btn btn--solid" data-scroll="#carta">Ver la carta</button>
+        <button class="btn btn--ghost" data-scroll="#catalogo">Comprar productos</button>
+      </div>
+    </div>
+    <a href="#esencia" class="hero__scroll" aria-label="Bajar">
+      <span></span> Deslizá
+    </a>
+  </section>
+
+  <!-- ===================== ESENCIA / NOSOTROS ===================== -->
+  <section class="essence theme-butter" id="esencia">
+    <div class="essence__grid">
+      <div class="essence__imgs">
+        <img class="essence__img essence__img--a" src="img/dec3175f-fa02-4d0f-9ee8-faab47efa55c.png" alt="Cartel luminoso BRUNA" />
+        <img class="essence__img essence__img--b" src="img/afa54ce4-8ab5-40f2-95bb-1fba5af456d9.png" alt="Frente de BRUNA" />
+        <span class="essence__badge">FRENTE A PLAZA MALVINAS</span>
+      </div>
+      <div class="essence__text">
+        <p class="eyebrow">Nuestra esencia</p>
+        <h2 class="section-title">Tu parada de café,<br/>frente a la plaza</h2>
+        <p>BRUNA nació de una idea simple: café de especialidad y pastelería para llevar,
+          a media cuadra sobre calle 20, justo enfrente de Plaza Malvinas. Pedís por la
+          ventana, te llevás algo rico y cruzás a disfrutarlo al sol.</p>
+        <p>Cálido y de luz baja, con buen grano, buena música y todo hecho acá. Un ritual
+          simple para empezar el día — o para cortar la tarde con un dulce.</p>
+        <div class="essence__stats">
+          <div><strong>+12</strong><span>cafés de especialidad</span></div>
+          <div><strong>100%</strong><span>pastelería propia</span></div>
+          <div><strong>20</strong><span>e/ 51 y 53, La Plata</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="features">
+    <p class="eyebrow eyebrow--center">Lo que nos hace BRUNA</p>
+    <h2 class="section-title section-title--center">Tres formas de disfrutarnos</h2>
+    <div class="features__grid">
+      <article class="feature">
+        <div class="feature__icon">☕</div>
+        <h3>Café de especialidad</h3>
+        <p>Granos seleccionados y extracción cuidada. Espresso, métodos y la leche
+          texturizada como corresponde.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__icon">🥐</div>
+        <h3>Pastelería propia</h3>
+        <p>Croissants de manteca, budines, cookies y cheesecake de frutos rojos.
+          Todo hecho acá, todos los días.</p>
+      </article>
+      <article class="feature">
+        <div class="feature__icon">🎧</div>
+        <h3>Noches con música</h3>
+        <p>Cuando cae el sol, BRUNA cambia de piel. Vinilos, DJs invitados y la copa
+          justa para alargar la charla.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CARTA / MENU ===================== -->
+  <section class="menu theme-butter" id="carta">
+    <div class="menu__grid">
+      <div class="menu__media">
+        <img src="img/56e41c03-024c-4e67-82a0-25d419149958.png" alt="Plato de BRUNA" />
+        <div class="menu__media-tag">Cocina · Brunch</div>
+      </div>
+      <div class="menu__list">
+        <p class="eyebrow">La carta</p>
+        <h2 class="section-title">Para beber<br/>despacio</h2>
+
+        <ul class="menu-items">
+          <li class="menu-item">
+            <div><h4>Espresso</h4><p>Doble, intenso, con crema dorada.</p></div>
+            <span class="dots"></span><b>$1.800</b>
+          </li>
+          <li class="menu-item">
+            <div><h4>Flat White</h4><p>Espresso y leche sedosa, equilibrio perfecto.</p></div>
+            <span class="dots"></span><b>$3.200</b>
+          </li>
+          <li class="menu-item">
+            <div><h4>Cappuccino <em>de la casa</em></h4><p>Espuma firme y cacao espolvoreado.</p></div>
+            <span class="dots"></span><b>$3.400</b>
+          </li>
+          <li class="menu-item">
+            <div><h4>Latte</h4><p>Suave y largo, ideal para acompañar.</p></div>
+            <span class="dots"></span><b>$3.500</b>
+          </li>
+          <li class="menu-item">
+            <div><h4>Mocha BRUNA</h4><p>Chocolate, espresso y crema.</p></div>
+            <span class="dots"></span><b>$3.900</b>
+          </li>
+          <li class="menu-item">
+            <div><h4>Cold Brew</h4><p>16 horas de infusión en frío.</p></div>
+            <span class="dots"></span><b>$3.600</b>
+          </li>
+        </ul>
+
+        <button class="btn btn--solid" data-scroll="#catalogo">Pedir para llevar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOCHES BRUNA (EVENT BANNER) ===================== -->
+  <section class="event" id="noches">
+    <div class="event__media">
+      <img src="img/74d42b1d-a130-4903-a9a4-8a3b91de06aa.png" alt="DJ en BRUNA" />
+      <div class="event__overlay"></div>
+    </div>
+    <div class="event__content">
+      <p class="eyebrow">Noches BRUNA</p>
+      <h2 class="event__title">Cuando cae el sol,<br/>suena la ciudad</h2>
+      <p class="event__sub">Viernes y sábados, DJ en vivo y la ventana abierta hasta tarde.
+        Pasá, llevate tu café o tu copa y quedate con la música en la vereda.</p>
+      <button class="btn btn--solid" id="reserveBtn">Seguinos en Instagram</button>
+    </div>
+  </section>
+
+  <!-- ===================== CATALOGO / PRODUCTOS ===================== -->
+  <section class="catalog theme-butter" id="catalogo">
+    <p class="eyebrow eyebrow--center">Tienda BRUNA</p>
+    <h2 class="section-title section-title--center">Llevate un pedazo de BRUNA</h2>
+    <p class="catalog__lead">Pedí online y retiralo por la ventana. Listo en minutos.</p>
+
+    <div class="catalog__filters" id="catalogFilters">
+      <button class="chip is-active" data-filter="all">Todo</button>
+      <button class="chip" data-filter="cafe">Café</button>
+      <button class="chip" data-filter="pasteleria">Pastelería</button>
+      <button class="chip" data-filter="cocina">Cocina</button>
+    </div>
+
+    <div class="catalog__grid" id="catalogGrid">
+      <!-- Cards inyectadas por script.js -->
+    </div>
+  </section>
+
+  <!-- ===================== HOURS + CONTACT (FOOTER) ===================== -->
+  <footer class="footer" id="contacto">
+    <div class="footer__top">
+      <div class="footer__hours">
+        <p class="eyebrow">Horarios</p>
+        <h3>Cuándo abrimos</h3>
+        <ul class="hours">
+          <li><span>Lunes</span><b class="closed">Cerrado</b></li>
+          <li><span>Mar — Jue</span><b>08:00 — 00:00</b></li>
+          <li><span>Vie — Sáb</span><b>08:00 — 03:00</b></li>
+          <li><span>Domingo</span><b>09:00 — 22:00</b></li>
+        </ul>
+        <div class="footer__contactdata">
+          <p>📍 Calle 20 e/ 51 y 53 — frente a Plaza Malvinas, La Plata</p>
+          <p>✉️ hola@bruna.cafe</p>
+          <p>📞 +54 221 123 4567</p>
+        </div>
+      </div>
+
+      <div class="footer__form">
+        <p class="eyebrow">Escribinos</p>
+        <h3>Pedidos y consultas</h3>
+        <form id="contactForm" class="form" novalidate>
+          <div class="form__row">
+            <input type="text" name="nombre" placeholder="Nombre" required />
+            <input type="email" name="email" placeholder="Email" required />
+          </div>
+          <div class="form__row">
+            <input type="tel" name="telefono" placeholder="Teléfono" />
+            <input type="text" name="retiro" placeholder="Día y horario de retiro" />
+          </div>
+          <textarea name="mensaje" rows="3" placeholder="Tu pedido o consulta..."></textarea>
+          <button type="submit" class="btn btn--solid btn--block">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="brand brand--footer">
+        <img src="img/bruna-logo.png" alt="BRUNA" class="brand__logo" />
+      </div>
+      <p class="footer__tag">Para comer y beber.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" data-social="instagram">Instagram</a>
+        <a href="#" aria-label="Spotify" data-social="spotify">Spotify</a>
+        <a href="#" aria-label="WhatsApp" data-social="whatsapp">WhatsApp</a>
+      </div>
+      <p class="footer__copy">© 2026 BRUNA · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== CART DRAWER ===================== -->
+  <div class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer__backdrop" id="drawerBackdrop"></div>
+    <aside class="drawer__panel" role="dialog" aria-label="Carrito">
+      <div class="drawer__head">
+        <h3>Tu pedido</h3>
+        <button class="drawer__close" id="drawerClose" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <div class="drawer__body" id="cartItems">
+        <p class="drawer__empty" id="cartEmpty">Tu carrito está vacío.<br/>Sumá algo rico de la tienda.</p>
+      </div>
+      <div class="drawer__foot">
+        <div class="drawer__total">
+          <span>Total</span><b id="cartTotal">$0</b>
+        </div>
+        <button class="btn btn--solid btn--block" id="checkoutBtn">Finalizar pedido</button>
+        <p class="drawer__note">Retiro por el local · pago al retirar</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
